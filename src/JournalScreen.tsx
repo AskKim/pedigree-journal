@@ -39,11 +39,10 @@ import {
   toggleMemoChecklistLine,
 } from '@askkim/pedigree-host/domain/speciesMemo';
 import type { MemoFormatAction } from '@askkim/pedigree-host/domain/speciesMemo';
-import type { Animal, BreedingRecord, JournalEntry, ShowEvent, SpeciesProfile } from '@askkim/pedigree-host/domain/models';
+import type { Animal, BreedingRecord, ShowEvent, SpeciesProfile } from '@askkim/pedigree-host/domain/models';
 type ActiveSpeciesData = { speciesProfile: SpeciesProfile; animals: Animal[]; herdById: Map<string, Animal>; breedings: BreedingRecord[]; shows: ShowEvent[]; journalEntries: JournalEntry[]; };
 import { useAccessibleDialog } from '@askkim/offline-pwa-engine/react/useAccessibleDialog';
 import { useAsyncKeyedLock, useAsyncSubmitLock } from '@askkim/offline-pwa-engine/react/useAsyncSubmitLock';
-import { usePedigreeHostUi } from '@askkim/pedigree-host/ui';
 import { usePedigreeHostUi } from '@askkim/pedigree-host/ui';
 import {
   entryToEditorState,

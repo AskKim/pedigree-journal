@@ -13,8 +13,8 @@ import type { useAsyncKeyedLock } from '@askkim/offline-pwa-engine/react/useAsyn
 import { getJournalCategoryMeta } from '../journal';
 import type { JournalEntry } from '@askkim/pedigree-host/domain/models';
 import { toggleMemoChecklistLine } from '@askkim/pedigree-host/domain/speciesMemo';
-import type { Animal, BreedingRecord, JournalEntry, ShowEvent, SpeciesProfile } from '@askkim/pedigree-host/domain/models';
-type ActiveSpeciesData = { speciesProfile: SpeciesProfile; animals: Animal[]; breedings: BreedingRecord[]; shows: ShowEvent[]; journalEntries: JournalEntry[]; };
+import type { Animal, BreedingRecord, ShowEvent, SpeciesProfile } from '@askkim/pedigree-host/domain/models';
+type ActiveSpeciesData = { speciesProfile: SpeciesProfile; animals: Animal[]; herdById: Map<string, Animal>; breedings: BreedingRecord[]; shows: ShowEvent[]; journalEntries: JournalEntry[]; };
 import { JournalEntryDeleteControl } from './JournalEntryDeleteControl';
 import { JournalEntryPhotoControl } from './JournalEntryPhotoControl';
 import { JournalRichTextBody } from './JournalRichTextBody';

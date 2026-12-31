@@ -12,8 +12,8 @@ import type { Dispatch, SetStateAction } from 'react';
 import type { useAsyncKeyedLock } from '@askkim/offline-pwa-engine/react/useAsyncSubmitLock';
 import type { groupJournalEntriesByMonthAndDate } from '../journal';
 import type { JournalEntry } from '@askkim/pedigree-host/domain/models';
-import type { Animal, BreedingRecord, JournalEntry, ShowEvent, SpeciesProfile } from '@askkim/pedigree-host/domain/models';
-type ActiveSpeciesData = { speciesProfile: SpeciesProfile; animals: Animal[]; breedings: BreedingRecord[]; shows: ShowEvent[]; journalEntries: JournalEntry[]; };
+import type { Animal, BreedingRecord, ShowEvent, SpeciesProfile } from '@askkim/pedigree-host/domain/models';
+type ActiveSpeciesData = { speciesProfile: SpeciesProfile; animals: Animal[]; herdById: Map<string, Animal>; breedings: BreedingRecord[]; shows: ShowEvent[]; journalEntries: JournalEntry[]; };
 import { JournalEntryCard } from './JournalEntryCard';
 
 interface JournalEntryTimelineProps {

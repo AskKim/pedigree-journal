@@ -8,8 +8,8 @@
  * Empty state section moved verbatim from `JournalScreen.tsx`.
  */
 import { BookOpen, Plus } from 'lucide-react';
-import type { Animal, BreedingRecord, JournalEntry, ShowEvent, SpeciesProfile } from '@askkim/pedigree-host/domain/models';
-type ActiveSpeciesData = { speciesProfile: SpeciesProfile; animals: Animal[]; breedings: BreedingRecord[]; shows: ShowEvent[]; journalEntries: JournalEntry[]; };
+import type { Animal, BreedingRecord, ShowEvent, SpeciesProfile } from '@askkim/pedigree-host/domain/models';
+type ActiveSpeciesData = { speciesProfile: SpeciesProfile; animals: Animal[]; herdById: Map<string, Animal>; breedings: BreedingRecord[]; shows: ShowEvent[]; journalEntries: JournalEntry[]; };
 import type { JournalEntry } from '@askkim/pedigree-host/domain/models';
 
 interface JournalEmptyStateProps {

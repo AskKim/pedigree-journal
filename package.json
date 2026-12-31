@@ -1,6 +1,6 @@
 {
   "name": "@askkim/pedigree-journal",
-  "version": "0.1.0-alpha.3",
+  "version": "0.1.0-alpha.4",
   "private": false,
   "description": "Dated Personal Journal entries per species plugin for The Free Pedigree Project (distinct from @askkim/care-log).",
   "license": "AGPL-3.0-or-later",
