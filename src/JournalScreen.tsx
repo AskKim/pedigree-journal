@@ -62,7 +62,7 @@ export interface JournalScreenProps {
   settings: WorkspaceSettings;
   onBackToHub: () => void;
   onOpenMemo?: () => void;
-  onOpenAnimal: (animalId: string) => void;
+  onOpenAnimal?: (animalId: string) => void;
   onSaveJournalEntry: (
     draft: Omit<JournalEntry, 'id' | 'createdAt' | 'updatedAt'> & { id?: string }
   ) => Promise<string | null> | Promise<boolean> | void;

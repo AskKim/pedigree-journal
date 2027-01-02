@@ -29,7 +29,7 @@ interface JournalEntryTimelineProps {
   entryActionLock: ReturnType<typeof useAsyncKeyedLock>;
   onDeleteJournalEntry: (id: string) => Promise<void> | void;
   setQuery: Dispatch<SetStateAction<string>>;
-  onOpenAnimal: (animalId: string) => void;
+  onOpenAnimal?: (animalId: string) => void;
 }
 
 export function JournalEntryTimeline({

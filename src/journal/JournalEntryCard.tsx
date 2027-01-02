@@ -32,7 +32,7 @@ interface JournalEntryCardProps {
   entryActionLock: ReturnType<typeof useAsyncKeyedLock>;
   onDeleteJournalEntry: (id: string) => Promise<void> | void;
   setQuery: Dispatch<SetStateAction<string>>;
-  onOpenAnimal: (animalId: string) => void;
+  onOpenAnimal?: (animalId: string) => void;
 }
 
 export function JournalEntryCard({
@@ -192,15 +192,22 @@ export function JournalEntryCard({
           ))}
           {linkedAnimals.map(({ id, animal: a }) =>
             a ? (
-              <button
-                key={id}
-                type="button"
-                onClick={() => onOpenAnimal(a.id)}
-                className="px-2 py-0.5 rounded-md bg-[var(--workspace-sage-tint)] border border-[var(--workspace-sage)]/40 text-[11px] font-medium text-[var(--workspace-sage)] hover:underline"
-              >
-                {a.name}
-                {a.tattoo ? ` (${a.tattoo})` : ''}
-              </button>
+              onOpenAnimal ? (
+                <button
+                  key={id}
+                  type="button"
+                  onClick={() => onOpenAnimal(a.id)}
+                  className="px-2 py-0.5 rounded-md bg-[var(--workspace-sage-tint)] border border-[var(--workspace-sage)]/40 text-[11px] font-medium text-[var(--workspace-sage)] hover:underline"
+                >
+                  {a.name}
+                  {a.tattoo ? ` (${a.tattoo})` : ''}
+                </button>
+              ) : (
+                <span className="px-2 py-0.5 rounded-md bg-[var(--workspace-sage-tint)] border border-[var(--workspace-sage)]/40 text-[11px] font-medium text-[var(--workspace-ink)]">
+                  {a.name}
+                  {a.tattoo ? ` (${a.tattoo})` : ''}
+                </span>
+              )
             ) : (
               <span
                 key={id}
